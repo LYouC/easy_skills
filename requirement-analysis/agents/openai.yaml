@@ -1,0 +1,3 @@
+interface:
+  display_name: "需求分析 / Requirement Analysis"
+  short_description: "交互式理清需求：先理解并确认，再补全边界、缺口、遗漏点与需拍板的决策点"
