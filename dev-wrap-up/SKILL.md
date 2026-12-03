@@ -1,6 +1,6 @@
 ---
 name: dev-wrap-up
-description: 开发收尾（复盘、文档同步、提交）。当开发任务完成，或用户说「收尾 / 复盘 / wrap up / 开发完成 / 收个尾」时使用；AI 察觉开发完成时应先询问用户、由其选择。Post-development wrap-up: retrospective, doc sync, and commit.
+description: "开发收尾（复盘、文档同步、提交）。当开发任务完成，或用户说「收尾 / 复盘 / wrap up / 开发完成 / 收个尾」时使用；AI 察觉开发完成时应先询问用户、由其选择。Post-development wrap-up: retrospective, doc sync, and commit."
 ---
 
 # 开发收尾（Dev Wrap-Up）
