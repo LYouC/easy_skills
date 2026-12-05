@@ -1,3 +1,3 @@
 interface:
   display_name: "项目初始化 / Project Init"
-  short_description: "动手前先对齐目标、架构与文档：完备性追问 → 复述与骨架审核 → 落地 AGENTS/PLAN 与模块 README；进度用 git 记录"
+  short_description: "动手前先对齐目标、架构与文档：完备性追问 → 复述与骨架审核 → 落地 AGENTS/PLAN/PROGRESS 文档体系"
